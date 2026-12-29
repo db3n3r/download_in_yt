@@ -1,7 +1,7 @@
 import argparse
 import sys
 
-import youtube_dl
+import yt_dlp
 
 
 def main():
@@ -9,7 +9,7 @@ def main():
     parser.add_argument('links', nargs='+', metavar='link', help='link do vídeo')
     args = parser.parse_args()
 
-    with youtube_dl.YoutubeDL() as ydl:
+    with yt_dlp.YoutubeDL() as ydl:
         return ydl.download(args.links)
 
 
